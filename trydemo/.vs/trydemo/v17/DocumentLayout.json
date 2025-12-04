@@ -1,0 +1,456 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\editproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\editproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\editorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\editorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\ordercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\ordercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\ordercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\ordercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\editorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\editorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\editorderform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\editorderform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\editproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\editproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\ordercard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\ordercard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\pickuppoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\pickuppoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\editproductform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\editproductform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\productcard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\productcard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|h:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B2242323-2B4D-4D70-A6EC-CF29ECFCD479}|trydemo\\trydemo.csproj|solutionrelative:trydemo\\model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\MainForm.cs",
+              "RelativeDocumentMoniker": "trydemo\\MainForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "trydemo\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:11:13.416Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\LoginForm.cs",
+              "RelativeDocumentMoniker": "trydemo\\LoginForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "trydemo\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:28:38.232Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\LoginForm.cs",
+              "RelativeDocumentMoniker": "trydemo\\LoginForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\LoginForm.cs",
+              "RelativeToolTip": "trydemo\\LoginForm.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAQwG8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:29:06.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "trydemo\\LoginForm.Designer.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\LoginForm.Designer.cs",
+              "RelativeToolTip": "trydemo\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAIwLYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:29:14.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\MainForm.cs",
+              "RelativeDocumentMoniker": "trydemo\\MainForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\MainForm.cs",
+              "RelativeToolTip": "trydemo\\MainForm.cs",
+              "ViewState": "AgIAAIcBAAAAAAAAAAAUwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:49:39.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "trydemo\\MainForm.Designer.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\MainForm.Designer.cs",
+              "RelativeToolTip": "trydemo\\MainForm.Designer.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAIwIAAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:50:47.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\Program.cs",
+              "RelativeDocumentMoniker": "trydemo\\Program.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\Program.cs",
+              "RelativeToolTip": "trydemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:49:23.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditOrderForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\EditOrderForm.cs",
+              "RelativeDocumentMoniker": "trydemo\\EditOrderForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\EditOrderForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "trydemo\\EditOrderForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:30:07.891Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditProductForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\EditProductForm.cs",
+              "RelativeDocumentMoniker": "trydemo\\EditProductForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\EditProductForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "trydemo\\EditProductForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:03:09.979Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Users.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\Users.cs",
+              "RelativeDocumentMoniker": "trydemo\\Users.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\Users.cs",
+              "RelativeToolTip": "trydemo\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:23:23.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductCard.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\ProductCard.cs",
+              "RelativeDocumentMoniker": "trydemo\\ProductCard.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\ProductCard.cs",
+              "RelativeToolTip": "trydemo\\ProductCard.cs",
+              "ViewState": "AgIAACoBAAAAAAAAAAAYwD0BAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:01:06.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\ProductCard.cs",
+              "RelativeDocumentMoniker": "trydemo\\ProductCard.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\ProductCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "trydemo\\ProductCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:25:08.619Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderCard.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\OrderCard.cs",
+              "RelativeDocumentMoniker": "trydemo\\OrderCard.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\OrderCard.cs",
+              "RelativeToolTip": "trydemo\\OrderCard.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAA4wBcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:26:25.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\OrderCard.cs",
+              "RelativeDocumentMoniker": "trydemo\\OrderCard.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\OrderCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "trydemo\\OrderCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:26:17.387Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EditOrderForm.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\EditOrderForm.cs",
+              "RelativeDocumentMoniker": "trydemo\\EditOrderForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\EditOrderForm.cs",
+              "RelativeToolTip": "trydemo\\EditOrderForm.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAiwHsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:30:51.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EditOrderForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\EditOrderForm.Designer.cs",
+              "RelativeDocumentMoniker": "trydemo\\EditOrderForm.Designer.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\EditOrderForm.Designer.cs",
+              "RelativeToolTip": "trydemo\\EditOrderForm.Designer.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAD4v1YAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:30:18.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EditProductForm.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\EditProductForm.cs",
+              "RelativeDocumentMoniker": "trydemo\\EditProductForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\EditProductForm.cs",
+              "RelativeToolTip": "trydemo\\EditProductForm.cs",
+              "ViewState": "AgIAAOsBAAAAAAAAAAAowBECAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:03:11.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderCard.Designer.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\OrderCard.Designer.cs",
+              "RelativeDocumentMoniker": "trydemo\\OrderCard.Designer.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\OrderCard.Designer.cs",
+              "RelativeToolTip": "trydemo\\OrderCard.Designer.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAD4v64AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:26:39.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OrderDetails.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\OrderDetails.cs",
+              "RelativeDocumentMoniker": "trydemo\\OrderDetails.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\OrderDetails.cs",
+              "RelativeToolTip": "trydemo\\OrderDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:22:43.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\Orders.cs",
+              "RelativeDocumentMoniker": "trydemo\\Orders.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\Orders.cs",
+              "RelativeToolTip": "trydemo\\Orders.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:22:46.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Model1.Context.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\Model1.Context.cs",
+              "RelativeDocumentMoniker": "trydemo\\Model1.Context.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\Model1.Context.cs",
+              "RelativeToolTip": "trydemo\\Model1.Context.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:32:10.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PickupPoints.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\PickupPoints.cs",
+              "RelativeDocumentMoniker": "trydemo\\PickupPoints.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\PickupPoints.cs",
+              "RelativeToolTip": "trydemo\\PickupPoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:22:53.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Products.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\Products.cs",
+              "RelativeDocumentMoniker": "trydemo\\Products.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\Products.cs",
+              "RelativeToolTip": "trydemo\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:22:55.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EditProductForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\EditProductForm.Designer.cs",
+              "RelativeDocumentMoniker": "trydemo\\EditProductForm.Designer.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\EditProductForm.Designer.cs",
+              "RelativeToolTip": "trydemo\\EditProductForm.Designer.cs",
+              "ViewState": "AgIAAH0BAAAAAAAAAAAIwI0BAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:43:35.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProductCard.Designer.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\ProductCard.Designer.cs",
+              "RelativeDocumentMoniker": "trydemo\\ProductCard.Designer.cs",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\ProductCard.Designer.cs",
+              "RelativeToolTip": "trydemo\\ProductCard.Designer.cs",
+              "ViewState": "AgIAAEcBAAAAAAAAAAAIwFUBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:27:16.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Model1.Context.tt",
+              "DocumentMoniker": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\Model1.Context.tt",
+              "RelativeDocumentMoniker": "trydemo\\Model1.Context.tt",
+              "ToolTip": "H:\\\u043F\u0440\u043E\u0431\u043D\u044B\u0439\u0434\u0435\u043C\u043E\\trydemo\\trydemo\\Model1.Context.tt",
+              "RelativeToolTip": "trydemo\\Model1.Context.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-04T07:23:53.116Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

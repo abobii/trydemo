@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="19c0bd21b5294d87942511a15a5ea796" Name="Diagram1" ZoomLevel="74" >
+        <EntityTypeShape EntityType="RomanovTryDemoModel.OrderDetails" Width="1.5" PointX="7.125" PointY="0.875" />
+        <EntityTypeShape EntityType="RomanovTryDemoModel.Orders" Width="1.5" PointX="4.875" PointY="0.5" />
+        <EntityTypeShape EntityType="RomanovTryDemoModel.PickupPoints" Width="1.5" PointX="2.625" PointY="1.125" />
+        <EntityTypeShape EntityType="RomanovTryDemoModel.Products" Width="1.5" PointX="4.875" PointY="6.25" />
+        <EntityTypeShape EntityType="RomanovTryDemoModel.Users" Width="1.5" PointX="9.625" PointY="3.375" />
+        <AssociationConnector Association="RomanovTryDemoModel.FK__OrderDeta__Order__5AEE82B9" />
+        <AssociationConnector Association="RomanovTryDemoModel.FK__OrderDeta__Produ__5BE2A6F2" />
+        <AssociationConnector Association="RomanovTryDemoModel.FK__Orders__PickupPo__5812160E" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
